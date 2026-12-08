@@ -80,7 +80,7 @@ details ul{margin:6px 0 0;padding-left:20px;max-width:80ch}
 .btn.wa,nav a.navcta.wa{background:#25d366;color:#06301a;border:0}
 .btn.wa:hover,nav a.navcta.wa:hover{background:#2ee072;filter:none}
 .walink{display:inline-flex;align-items:center;font-weight:600}
-.fab{display:none}
+.fab{display:none}.jump{display:none}
 @media(max-width:600px){
  .bar{padding:12px 16px 6px;gap:8px}
  .brand{font-size:22px}.brand small{font-size:12px}
@@ -98,10 +98,9 @@ details ul{margin:6px 0 0;padding-left:20px;max-width:80ch}
  .card>img{aspect-ratio:16/10}
  .cbody{padding:14px 14px 16px}
  .card .btn{align-self:stretch;justify-content:center}
- .trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;max-width:none;margin:0 -16px;padding:0 16px 6px}
- .trio a{flex:0 0 62%;scroll-snap-align:start}
- .trio video{aspect-ratio:1}
- .trio span{flex-direction:column;gap:0;font-size:13px;padding:8px 10px}
+ .trio{display:none}
+ #mesa>img{display:none}
+ .jump{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0}.jump a{padding:10px 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:600;background:var(--card)}
  .prod h2{font-size:30px}
  .size{white-space:normal}.size small{display:block;margin:2px 0 0}
  .media{max-width:none}
@@ -229,6 +228,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
   <div class="wrap">
     <h2>Caixas de madeira para hortifrúti</h2>
     <p class="lead">Três modelos fabricados na nossa serraria. Veja cada caixa girando em 3D, as fotos reais tiradas no galpão e as medidas.</p>
+    <p class="jump"><a href="#caixa-a">Engradado A</a><a href="#caixa-b">Caixa B</a><a href="#caixa-c">Caixa C</a></p>
     <div class="trio">
       <a href="#caixa-a"><video src="video/caixa_A.mp4" poster="img/poster_A.jpg" muted loop playsinline preload="none" aria-label="Engradado A girando"></video><span><b>Engradado A</b>vazado, com pés</span></a>
       <a href="#caixa-b"><video src="video/caixa_B.mp4" poster="img/poster_B.jpg" muted loop playsinline preload="none" aria-label="Caixa B girando"></video><span><b>Caixa B</b>≈ 51 × 31 × 26 cm</span></a>
