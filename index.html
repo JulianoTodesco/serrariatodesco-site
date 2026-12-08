@@ -80,6 +80,21 @@ details ul{margin:6px 0 0;padding-left:20px;max-width:80ch}
 .btn.wa,nav a.navcta.wa{background:#25d366;color:#06301a;border:0}
 .btn.wa:hover,nav a.navcta.wa:hover{background:#2ee072;filter:none}
 .walink{display:inline-flex;align-items:center;font-weight:600}
+dialog#orc{border:0;border-radius:14px;padding:0;width:min(560px,94vw);max-height:92vh;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog#orc::backdrop{background:rgba(20,14,9,.6)}
+#orcf{padding:24px clamp(16px,4vw,28px) 20px;display:flex;flex-direction:column;gap:8px;position:relative}
+#orcf h2{font-size:32px}.orc-prod{margin:0 0 6px;color:var(--euc);font-weight:600}
+#orcf .x{position:absolute;top:8px;right:8px;width:44px;height:44px;font-size:26px;line-height:1;padding:0;border:0;background:transparent}
+.btn.big{justify-content:center;font-size:17px;white-space:normal;text-align:center}
+.ou{margin:10px 0 0;color:var(--mute);font-size:15px}
+#orcf label{font-weight:600;font-size:14px;margin-top:4px;display:block}
+#orcf input,#orcf textarea{width:100%;font:16px Inter,system-ui,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+#orcf input:focus-visible,#orcf textarea:focus-visible{outline:3px solid var(--euc);outline-offset:1px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}.acts .btn{cursor:pointer;font-size:16px}
+.btn.mail{background:#231a12;color:var(--pine);border:0}
+.err{color:var(--euc);font-weight:600;margin:4px 0 0}.fine{font-size:13px;color:var(--mute);margin:6px 0 0}
+@media(max-width:600px){.row2{grid-template-columns:minmax(0,1fr)}}
 .herogrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:center}
 .heroimg{margin:0}.heroimg img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;display:block}
 .heroimg figcaption{font-size:13px;color:#cdbca6;padding-top:6px}
@@ -148,7 +163,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
           <p>Tábuas largas serradas na nossa serraria, para obra, caixaria ou marcenaria. Também temos peças mais grossas, como vigas e caibros.</p>
           <ul><li>Larguras já medidas: ≈ 21, 26 e 30 cm</li><li>Espessuras, comprimentos e espécies: consulte</li><li>Corte sob medida: pergunte</li></ul>
           <div class="mini"><img src="img/D05.jpg" alt="Topo das tábuas empilhadas" loading="lazy"><img src="img/D06.jpg" alt="Vigas e caibros avermelhados" loading="lazy"><img src="img/D07.jpg" alt="Tábua de cerca de 30 cm medida com fita" loading="lazy"></div>
-          <a class="wa btn" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento de tábuas</a>
+          <a class="wa btn" data-orc="Tábuas e peças serradas" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento de tábuas</a>
         </div>
       </article>
       <article class="card" id="mesa">
@@ -158,7 +173,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
           <h2>Uma prancha inteira vira o tampo da mesa</h2>
           <p>Prancha maciça e grossa, com a borda natural do tronco. Esta mesa, para 10 pessoas, foi feita com uma prancha da nossa serraria e envernizada pelo cliente.</p>
           <ul><li>Eucalipto de reflorestamento, tom avermelhado</li><li>Tamanhos disponíveis: consulte</li><li>Vendemos a prancha; a mesa é montada pelo seu marceneiro</li></ul>
-          <a class="wa btn" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir prancha para mesa</a>
+          <a class="wa btn" data-orc="Prancha para mesa" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir prancha para mesa</a>
         </div>
       </article>
       <article class="card" id="cama">
@@ -168,7 +183,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
           <h2>Cabeceira de cama com borda viva</h2>
           <p>Duas pranchas sobrepostas formam uma cabeceira larga, que passa dos lados da cama e faz as vezes de criado-mudo. Dá para embutir as tomadas na própria madeira.</p>
           <ul><li>Eucalipto de reflorestamento, acabamento rústico</li><li>Tamanhos disponíveis: consulte</li><li>Vendemos as pranchas; a montagem fica com o cliente</li></ul>
-          <a class="wa btn" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir prancha para cabeceira</a>
+          <a class="wa btn" data-orc="Prancha para cabeceira" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir prancha para cabeceira</a>
         </div>
       </article>
     </div>
@@ -223,6 +238,30 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
   </div>
 </footer>
 
+<dialog id="orc" aria-labelledby="orc-t">
+  <form id="orcf" novalidate>
+    <button type="button" class="x" id="orc-x" aria-label="Fechar">×</button>
+    <h2 id="orc-t">Pedir orçamento</h2>
+    <p class="orc-prod" id="orc-prod"></p>
+    <a class="wa btn big" id="orc-wa" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp: (15) 99695-7580</a>
+    <p class="ou">ou escreva o seu pedido aqui:</p>
+    <label for="o-ped">O que você precisa</label>
+    <textarea id="o-ped" rows="4" placeholder="Ex.: 20 tábuas de 30 cm de largura, 3 m de comprimento"></textarea>
+    <div class="row2">
+      <div><label for="o-nome">Seu nome</label><input id="o-nome" autocomplete="name"></div>
+      <div><label for="o-cid">Cidade</label><input id="o-cid" autocomplete="address-level2"></div>
+    </div>
+    <label for="o-cont">Telefone ou e-mail para resposta</label>
+    <input id="o-cont" autocomplete="tel" inputmode="email">
+    <p class="err" id="o-err" role="alert" hidden>Escreva o pedido e um telefone ou e-mail para a gente responder.</p>
+    <div class="acts">
+      <button type="submit" class="wa btn" data-via="wa"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
+      <button type="submit" class="btn mail" data-via="mail">Enviar por e-mail</button>
+    </div>
+    <p class="fine">O pedido é enviado pelo seu WhatsApp ou pelo seu e-mail. O site não guarda nenhum dado. <a href="privacidade.html">Privacidade</a></p>
+  </form>
+</dialog>
+
 <script>
 {
 const P=[
@@ -274,6 +313,7 @@ main.innerHTML=P.map(p=>`
     <div class="size">${p.size}<small>${p.sizeNote}</small></div>
     <p class="lead">${p.lead}</p>
     <table><tbody>${p.rows.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</tbody></table>
+    <p><a class="wa btn" data-orc="${p.tag} – ${p.name}" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento da ${p.tag}</a></p>
     <div class="gal">
       <div class="strip" tabindex="0" aria-label="Fotos ${p.tag}">${p.imgs.map(i=>`<figure><img src="img/${i[0]}" alt="${i[1]}" loading="lazy"><figcaption>${i[1]}</figcaption></figure>`).join('')}</div>
       ${p.imgs.length>2?`<div class="galnav"><button type="button" data-g="-1" aria-label="Foto anterior">‹</button><button type="button" data-g="1" aria-label="Próxima foto">›</button></div>`:''}
@@ -297,6 +337,29 @@ document.addEventListener('click',e=>{
     s.scrollBy({left:w*Number(t.dataset.g),behavior:reduce?'auto':'smooth'});
   }
 });
+const dlg=document.getElementById('orc'),f=document.getElementById('orcf');
+let prod='';
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-orc]');if(!a||!dlg.showModal)return;
+  e.preventDefault();prod=a.dataset.orc;
+  document.getElementById('orc-prod').textContent=prod;
+  document.getElementById('orc-wa').href='https://wa.me/5515996957580?text='+encodeURIComponent('Olá! Vim pelo site da Serraria Irmãos Todesco. Quero um orçamento de: '+prod+'.');
+  document.getElementById('o-err').hidden=true;
+  dlg.showModal();document.getElementById('o-ped').focus();
+});
+document.getElementById('orc-x').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const ped=v('o-ped'),nome=v('o-nome'),cid=v('o-cid'),cont=v('o-cont');
+  if(!ped||!cont){document.getElementById('o-err').hidden=false;return}
+  const txt='Olá! Vim pelo site da Serraria Irmãos Todesco.\n\nOrçamento de: '+prod+'\nPedido: '+ped+(nome?'\nNome: '+nome:'')+(cid?'\nCidade: '+cid:'')+'\nContato: '+cont;
+  const via=(e.submitter&&e.submitter.dataset.via)||'wa';
+  const url=via==='mail'?'mailto:serraria.todesco@gmail.com?subject='+encodeURIComponent('Pedido de orçamento – '+prod)+'&body='+encodeURIComponent(txt):'https://wa.me/5515996957580?text='+encodeURIComponent(txt);
+  window.open(url,'_blank')||(location.href=url);
+});
+
 document.addEventListener('keydown',e=>{
   const s=e.target.closest&&e.target.closest('.strip');if(!s)return;
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const w=s.querySelector('figure').getBoundingClientRect().width+10;s.scrollBy({left:e.key==='ArrowRight'?w:-w,behavior:reduce?'auto':'smooth'})}
