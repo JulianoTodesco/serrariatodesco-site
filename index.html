@@ -80,6 +80,39 @@ details ul{margin:6px 0 0;padding-left:20px;max-width:80ch}
 .btn.wa,nav a.navcta.wa{background:#25d366;color:#06301a;border:0}
 .btn.wa:hover,nav a.navcta.wa:hover{background:#2ee072;filter:none}
 .walink{display:inline-flex;align-items:center;font-weight:600}
+.fab{display:none}
+@media(max-width:600px){
+ .bar{padding:12px 16px 6px;gap:8px}
+ .brand{font-size:22px}.brand small{font-size:12px}
+ nav{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:2px;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+ nav::-webkit-scrollbar{display:none}
+ nav a{flex:none;padding:8px 10px;font-size:15px}
+ nav a.navcta{display:none}
+ .herogrid{gap:16px}
+ .hero h1{font-size:32px}
+ .hero p{font-size:16px;margin:10px 0 16px}
+ .heroimg{order:-1}.heroimg img{aspect-ratio:16/9}.heroimg figcaption{font-size:12px}
+ .cta .btn{flex:1 1 100%;justify-content:center}
+ .band{padding:24px 16px}
+ .dest .cards{gap:16px}
+ .card>img{aspect-ratio:16/10}
+ .cbody{padding:14px 14px 16px}
+ .card .btn{align-self:stretch;justify-content:center}
+ .trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;max-width:none;margin:0 -16px;padding:0 16px 6px}
+ .trio a{flex:0 0 62%;scroll-snap-align:start}
+ .trio video{aspect-ratio:1}
+ .trio span{flex-direction:column;gap:0;font-size:13px;padding:8px 10px}
+ .prod h2{font-size:30px}
+ .size{white-space:normal}.size small{display:block;margin:2px 0 0}
+ .media{max-width:none}
+ table{font-size:14px}th,td{padding:7px 6px}th{width:38%}
+ .prod .btn{display:flex;justify-content:center}
+ .strip figure{flex-basis:80%}
+ .contact dl{grid-template-columns:minmax(0,1fr);gap:2px}.contact dd{margin-bottom:10px}
+ .fab{display:flex;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;background:#25d366;color:#06301a;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:20}
+ .fab svg{width:32px;height:32px}
+ footer{padding-bottom:90px}
+}
 dialog#orc{border:0;border-radius:14px;padding:0;width:min(560px,94vw);max-height:92vh;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
 dialog#orc::backdrop{background:rgba(20,14,9,.6)}
 #orcf{padding:24px clamp(16px,4vw,28px) 20px;display:flex;flex-direction:column;gap:8px;position:relative}
@@ -197,9 +230,9 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
     <h2>Caixas de madeira para hortifrúti</h2>
     <p class="lead">Três modelos fabricados na nossa serraria. Veja cada caixa girando em 3D, as fotos reais tiradas no galpão e as medidas.</p>
     <div class="trio">
-      <a href="#caixa-a"><video src="video/caixa_A.mp4" poster="img/poster_A.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Engradado A girando"></video><span><b>Engradado A</b>vazado, com pés</span></a>
-      <a href="#caixa-b"><video src="video/caixa_B.mp4" poster="img/poster_B.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Caixa B girando"></video><span><b>Caixa B</b>≈ 51 × 31 × 26 cm</span></a>
-      <a href="#caixa-c"><video src="video/caixa_C.mp4" poster="img/poster_C.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Caixa C girando"></video><span><b>Caixa C</b>49 × 22 × 30 cm</span></a>
+      <a href="#caixa-a"><video src="video/caixa_A.mp4" poster="img/poster_A.jpg" muted loop playsinline preload="none" aria-label="Engradado A girando"></video><span><b>Engradado A</b>vazado, com pés</span></a>
+      <a href="#caixa-b"><video src="video/caixa_B.mp4" poster="img/poster_B.jpg" muted loop playsinline preload="none" aria-label="Caixa B girando"></video><span><b>Caixa B</b>≈ 51 × 31 × 26 cm</span></a>
+      <a href="#caixa-c"><video src="video/caixa_C.mp4" poster="img/poster_C.jpg" muted loop playsinline preload="none" aria-label="Caixa C girando"></video><span><b>Caixa C</b>49 × 22 × 30 cm</span></a>
     </div>
   </div>
 </section>
@@ -270,6 +303,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
   </form>
 </dialog>
 
+<a class="fab" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 <script>
 {
 const P=[
@@ -312,7 +346,7 @@ const main=document.getElementById('produtos');
 main.innerHTML=P.map(p=>`
 <section class="band prod" id="${p.id}"><div class="wrap">
   <div class="media">
-    <video id="v-${p.id}" src="video/${p.video}" poster="img/${p.poster}" muted loop playsinline autoplay preload="metadata" aria-label="${p.tag} girando em 3D"></video>
+    <video id="v-${p.id}" src="video/${p.video}" poster="img/${p.poster}" muted loop playsinline preload="none" aria-label="${p.tag} girando em 3D"></video>
     ${p.alt?`<div class="toggle" role="group" aria-label="Vídeo"><button type="button" aria-pressed="true" data-v="${p.id}" data-src="video/${p.video}">Girando</button><button type="button" aria-pressed="false" data-v="${p.id}" data-src="video/${p.alt}">Desmontando</button></div>`:''}
   </div>
   <div>
@@ -330,7 +364,10 @@ main.innerHTML=P.map(p=>`
 </div></section>`).join('');
 
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(reduce)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+if(reduce)document.querySelectorAll('video').forEach(v=>{v.pause();v.controls=true});
+const vo=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(reduce)return;if(en.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+document.querySelectorAll('video').forEach(v=>vo.observe(v));
+
 
 document.addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;
