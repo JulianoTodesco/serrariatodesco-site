@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://serrariatodesco.com.br/sitemap.xml
