@@ -5,9 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Serraria Irmãos Todesco – Tapiraí, SP</title>
 <meta name="description" content="Serraria em Tapiraí – SP desde 1985: tábuas, pranchas de borda viva de eucalipto e caixas de madeira para hortifrúti. Venda pelo WhatsApp ou na serraria.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/saira-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/E02-800.webp" imagesrcset="img/E02-400.webp 400w, img/E02-800.webp 800w, img/E02-1200.webp 1200w" imagesizes="(max-width:820px) 92vw, 580px" fetchpriority="high">
 <style>
+/* Fontes hospedadas no próprio site (Google Fonts, licença OFL), sem bloquear a página */
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Saira Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/saira-condensed-600-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Saira Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/saira-condensed-700-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* VOICE: direto e honesto, como um vendedor da serraria mostrando a caixa na mão.
    IDEA: a etiqueta carimbada na cabeceira de uma caixa, e a borda viva do tronco.
    PICTURE: as três caixas girando lado a lado, cada uma no seu "palete".
@@ -18,6 +23,7 @@
 --trunk:#231a12;--pine:#f0c766;--euc:light-dark(#a8432a,#e07a5c);--card:light-dark(#fff,#1e1813);--line:light-dark(#e6dccd,#3a2f25)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+img{height:auto}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.stamp{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
 a{color:inherit}
@@ -197,7 +203,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
           <a class="btn ghost" href="#contato">Ver endereço e como comprar</a>
         </div>
       </div>
-      <figure class="heroimg"><img src="img/E02.jpg" alt="Mesa de jantar feita com uma prancha de borda viva da serraria"><figcaption>Mesa feita por um cliente com uma prancha da serraria</figcaption></figure>
+      <figure class="heroimg"><img src="img/E02-800.webp" srcset="img/E02-400.webp 400w, img/E02-800.webp 800w, img/E02-1200.webp 1200w" sizes="(max-width:820px) 92vw, 580px" width="1400" height="650" fetchpriority="high" alt="Mesa de jantar feita com uma prancha de borda viva da serraria"><figcaption>Mesa feita por um cliente com uma prancha da serraria</figcaption></figure>
     </div>
   </section>
 </header>
@@ -207,18 +213,18 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
   <div class="wrap">
     <div class="cards">
       <article class="card" id="tabuas">
-        <img src="img/D01.jpg" alt="Pilha de tábuas serradas no galpão da serraria" loading="lazy">
+        <img src="img/D01-800.webp" srcset="img/D01-400.webp 400w, img/D01-800.webp 800w, img/D01-1040.webp 1040w" sizes="(max-width:600px) 92vw, (max-width:900px) 38vw, 400px" width="1040" height="670" alt="Pilha de tábuas serradas no galpão da serraria" loading="lazy">
         <div class="cbody">
           <span class="stamp">Tábuas</span>
           <h2>Tábuas e peças serradas</h2>
           <p>Tábuas largas serradas na nossa serraria, para obra, caixaria ou marcenaria. Também temos peças mais grossas, como vigas e caibros.</p>
           <ul><li>Larguras já medidas: ≈ 21, 26 e 30 cm</li><li>Espessuras, comprimentos e espécies: consulte</li><li>Corte sob medida: pergunte</li></ul>
-          <div class="mini"><img src="img/D05.jpg" alt="Topo das tábuas empilhadas" loading="lazy"><img src="img/D06.jpg" alt="Vigas e caibros avermelhados" loading="lazy"><img src="img/D07.jpg" alt="Tábua de cerca de 30 cm medida com fita" loading="lazy"></div>
+          <div class="mini"><img src="img/D05-400.webp" srcset="img/D05-240.webp 240w, img/D05-400.webp 400w, img/D05-800.webp 800w, img/D05-1000.webp 1000w" sizes="(max-width:600px) 30vw, (max-width:900px) 18vw, 120px" width="1000" height="750" alt="Topo das tábuas empilhadas" loading="lazy"><img src="img/D06-400.webp" srcset="img/D06-240.webp 240w, img/D06-400.webp 400w, img/D06-800.webp 800w, img/D06-960.webp 960w" sizes="(max-width:600px) 30vw, (max-width:900px) 18vw, 120px" width="960" height="880" alt="Vigas e caibros avermelhados" loading="lazy"><img src="img/D07-400.webp" srcset="img/D07-240.webp 240w, img/D07-400.webp 400w, img/D07-800.webp 800w, img/D07-1000.webp 1000w" sizes="(max-width:600px) 30vw, (max-width:900px) 18vw, 120px" width="1000" height="750" alt="Tábua de cerca de 30 cm medida com fita" loading="lazy"></div>
           <a class="wa btn" data-orc="Tábuas e peças serradas" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento de tábuas</a>
         </div>
       </article>
       <article class="card" id="mesa">
-        <img src="img/E01.jpg" alt="Mesa de jantar para 10 lugares em prancha de borda viva" loading="lazy">
+        <img src="img/E01-800.webp" srcset="img/E01-400.webp 400w, img/E01-800.webp 800w, img/E01-1200.webp 1200w" sizes="(max-width:600px) 92vw, (max-width:900px) 38vw, 400px" width="1400" height="760" alt="Mesa de jantar para 10 lugares em prancha de borda viva" loading="lazy">
         <div class="cbody">
           <span class="stamp">Prancha para mesa</span>
           <h2>Uma prancha inteira vira o tampo da mesa</h2>
@@ -228,7 +234,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
         </div>
       </article>
       <article class="card" id="cama">
-        <img src="img/F02.jpg" class="tall" alt="Cabeceira de cama em prancha de borda viva, com tomada embutida" loading="lazy">
+        <img src="img/F02-375.webp" width="375" height="1000" class="tall" alt="Cabeceira de cama em prancha de borda viva, com tomada embutida" loading="lazy">
         <div class="cbody">
           <span class="stamp">Prancha para cabeceira</span>
           <h2>Cabeceira de cama com borda viva</h2>
@@ -238,7 +244,7 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
         </div>
       </article>
     </div>
-    <figure class="panor"><img src="img/F01.jpg" alt="Borda viva da cabeceira vista de frente" loading="lazy"><figcaption>A borda viva: cada prancha tem o desenho do seu próprio tronco.</figcaption></figure>
+    <figure class="panor"><img src="img/F01-800.webp" srcset="img/F01-400.webp 400w, img/F01-800.webp 800w, img/F01-1200.webp 1200w" sizes="(max-width:1300px) 92vw, 1220px" width="1400" height="206" alt="Borda viva da cabeceira vista de frente" loading="lazy"><figcaption>A borda viva: cada prancha tem o desenho do seu próprio tronco.</figcaption></figure>
   </div>
 </section>
 
@@ -248,9 +254,9 @@ nav a.navcta{background:var(--pine);color:#231a12;font-weight:600}
     <p class="lead">Três modelos fabricados na nossa serraria. Veja cada caixa girando em 3D, as fotos reais tiradas no galpão e as medidas.</p>
     <p class="jump"><a href="#caixa-a">Engradado A</a><a href="#caixa-b">Caixa B</a><a href="#caixa-c">Caixa C</a></p>
     <div class="trio">
-      <a href="#caixa-a"><video src="video/caixa_A.mp4" poster="img/poster_A.jpg" muted loop playsinline preload="none" aria-label="Engradado A girando"></video><span><b>Engradado A</b>vazado, com pés</span></a>
-      <a href="#caixa-b"><video src="video/caixa_B.mp4" poster="img/poster_B.jpg" muted loop playsinline preload="none" aria-label="Caixa B girando"></video><span><b>Caixa B</b>≈ 51 × 31 × 26 cm</span></a>
-      <a href="#caixa-c"><video src="video/caixa_C.mp4" poster="img/poster_C.jpg" muted loop playsinline preload="none" aria-label="Caixa C girando"></video><span><b>Caixa C</b>49 × 22 × 30 cm</span></a>
+      <a href="#caixa-a"><video src="video/caixa_A.mp4" poster="img/poster_A-720.webp" muted loop playsinline preload="none" aria-label="Engradado A girando"></video><span><b>Engradado A</b>vazado, com pés</span></a>
+      <a href="#caixa-b"><video src="video/caixa_B.mp4" poster="img/poster_B-720.webp" muted loop playsinline preload="none" aria-label="Caixa B girando"></video><span><b>Caixa B</b>≈ 51 × 31 × 26 cm</span></a>
+      <a href="#caixa-c"><video src="video/caixa_C.mp4" poster="img/poster_C-720.webp" muted loop playsinline preload="none" aria-label="Caixa C girando"></video><span><b>Caixa C</b>49 × 22 × 30 cm</span></a>
     </div>
   </div>
 </section>
@@ -361,11 +367,14 @@ const P=[
         ['Uso indicado','Hortifrúti']],
   imgs:[['C16.jpg','Vista 3/4: lateral e cabeceira'],['C25.jpg','As três medidas: 49, 22 e 30 cm'],['C22.jpg','Lateral com as duas tábuas'],['C24.jpg','Cabeceira inteira'],['C11.jpg','Estoque de caixas C (lote avermelhado)']]}
 ];
+// fotos em WebP: tamanhos disponíveis (largura, altura, versões)
+const DIM={A01:[960,770,[400,800,960]],A11:[750,1000,[400,750]],B11:[750,1000,[400,750]],B17:[1000,754,[400,800,1000]],B21:[1000,948,[400,800,1000]],C11:[750,1000,[400,750]],C16:[1000,754,[400,800,1000]],C22:[1000,652,[400,800,1000]],C24:[919,1000,[400,800,919]],C25:[1000,733,[400,800,1000]]};
+const pic=f=>{const n=f.replace('.jpg',''),[w,h,v]=DIM[n];return `<img src="img/${n}-${v.filter(x=>x<=800).pop()}.webp" srcset="${v.map(x=>`img/${n}-${x}.webp ${x}w`).join(', ')}" sizes="(max-width:600px) 80vw, 340px" width="${w}" height="${h}"`};
 const main=document.getElementById('produtos');
 main.innerHTML=P.map(p=>`
 <section class="band prod" id="${p.id}"><div class="wrap">
   <div class="media">
-    <video id="v-${p.id}" src="video/${p.video}" poster="img/${p.poster}" muted loop playsinline preload="none" aria-label="${p.tag} girando em 3D"></video>
+    <video id="v-${p.id}" src="video/${p.video}" poster="img/${p.poster.replace('.jpg','-720.webp')}" muted loop playsinline preload="none" aria-label="${p.tag} girando em 3D"></video>
     ${p.alt?`<div class="toggle" role="group" aria-label="Vídeo"><button type="button" aria-pressed="true" data-v="${p.id}" data-src="video/${p.video}">Girando</button><button type="button" aria-pressed="false" data-v="${p.id}" data-src="video/${p.alt}">Desmontando</button></div>`:''}
   </div>
   <div>
@@ -376,7 +385,7 @@ main.innerHTML=P.map(p=>`
     <table><tbody>${p.rows.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</tbody></table>
     <p><a class="wa btn" data-orc="${p.tag} – ${p.name}" href="https://wa.me/5515996957580?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Serraria%20Irm%C3%A3os%20Todesco." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento da ${p.tag}</a></p>
     <div class="gal">
-      <div class="strip" tabindex="0" aria-label="Fotos ${p.tag}">${p.imgs.map(i=>`<figure><img src="img/${i[0]}" alt="${i[1]}" loading="lazy"><figcaption>${i[1]}</figcaption></figure>`).join('')}</div>
+      <div class="strip" tabindex="0" aria-label="Fotos ${p.tag}">${p.imgs.map(i=>`<figure>${pic(i[0])} alt="${i[1]}" loading="lazy"><figcaption>${i[1]}</figcaption></figure>`).join('')}</div>
       ${p.imgs.length>2?`<div class="galnav"><button type="button" data-g="-1" aria-label="Foto anterior">‹</button><button type="button" data-g="1" aria-label="Próxima foto">›</button></div>`:''}
     </div>
   </div>
